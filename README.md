@@ -6,7 +6,7 @@ I'm a graduate student in computational data analytics with a background in math
 
 ## Selected projects
 
-### [Student Academic Performance Analysis](https://github.com/nanibot1/student-academic-performance-analysis)
+### [Student Academic Performance Analysis](https://github.com/jihongcha/student-academic-performance-analysis)
 *Applied statistics · Observational research · Python · Group-aware validation*
 
 Collaborative UC San Diego research project examining associations between self-reported alcohol consumption and student grades. My original contributions included exploratory analysis, predictive modeling, research ethics and interpretation. The repository also documents a later assisted methodological review.
@@ -14,25 +14,25 @@ Collaborative UC San Diego research project examining associations between self-
 - The follow-up analyzes 1,044 course observations, retains zero grades and uses grouped validation with fold-local preprocessing.
 - Balanced linear SVM achieved **71.3% internal cross-validated balanced accuracy** without prior grades. Observational findings are not causal.
 
-[Research report and contribution statements](https://github.com/nanibot1/student-academic-performance-analysis/blob/main/README.md) · [Methodology audit](https://github.com/nanibot1/student-academic-performance-analysis/blob/main/docs/methodology-audit.md)
+[Research report and contribution statements](https://github.com/jihongcha/student-academic-performance-analysis/blob/main/README.md) · [Methodology audit](https://github.com/jihongcha/student-academic-performance-analysis/blob/main/docs/methodology-audit.md)
 
-### [Healthcare Translation App](https://github.com/nanibot1/nanibot1-healthcare-translation-app)
+### [Healthcare Translation App](https://github.com/jihongcha/nanibot1-healthcare-translation-app)
 *Digital health prototype · TypeScript · Next.js · Privacy-aware design*
 
 A student-built multilingual communication prototype exploring human review of AI-assisted translation. The sample mode uses fictional inputs without provider credentials; the optional live demonstration includes consent and server-side safeguards. This is not a validated clinical translation tool.
 
-[Desktop preview](https://github.com/nanibot1/nanibot1-healthcare-translation-app/blob/main/docs/previews/offline-desktop.png) · [Architecture and privacy review](https://github.com/nanibot1/nanibot1-healthcare-translation-app/blob/main/docs/architecture-and-privacy.md)
+[Desktop preview](https://github.com/jihongcha/nanibot1-healthcare-translation-app/blob/main/docs/previews/offline-desktop.png) · [Architecture and privacy review](https://github.com/jihongcha/nanibot1-healthcare-translation-app/blob/main/docs/architecture-and-privacy.md)
 
-### [House Price Prediction Model](https://github.com/nanibot1/House-Price-Prediction-Model)
+### [House Price Prediction Model](https://github.com/jihongcha/House-Price-Prediction-Model)
 *Predictive modeling · Python · scikit-learn · Gradient boosting*
 
 A tabular regression project using Ames Housing data. The maintained experiment compares six model configurations and a nested ensemble with leakage-aware validation. In the documented full internal evaluation, CatBoost achieved the lowest observed pooled out-of-fold log-RMSE (**0.1250**); this is not an external test score.
 
-[Full evaluation metrics](https://github.com/nanibot1/House-Price-Prediction-Model/blob/main/reports/full_metrics.csv) · [Validation protocol](https://github.com/nanibot1/House-Price-Prediction-Model/blob/main/docs/validation-audit.md)
+[Full evaluation metrics](https://github.com/jihongcha/House-Price-Prediction-Model/blob/main/reports/full_metrics.csv) · [Validation protocol](https://github.com/jihongcha/House-Price-Prediction-Model/blob/main/docs/validation-audit.md)
 
 ### Additional engineering work
 
-[Discord Community Bot](https://github.com/nanibot1/discord_bot) — Python application demonstrating API integration, asynchronous programming, SQLite, permission checks, configuration management and automated offline tests.
+[Discord Community Bot](https://github.com/jihongcha/discord_bot) — Python application demonstrating API integration, asynchronous programming, SQLite, permission checks, configuration management and automated offline tests.
 
 ## Education
 
