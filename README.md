@@ -6,6 +6,16 @@ I'm a graduate student in computational data analytics with a background in math
 
 ## Selected projects
 
+### [Hospital-Onset Infection Surveillance](https://github.com/jihongcha/hospital-onset-infection-surveillance)
+*Graduate research · Epidemiology · Clinical analytics · Machine learning · LLMs*
+
+Collaborative Georgia Tech CSE 8803 EPI research (Fall 2026) with Shardul Dhande, evaluating how LLM memory strategies affect next-day hospital-onset infection surveillance. I conducted the MIMIC-IV study; my partner conducted the MIMIC-III study.
+
+- Evaluated Llama 3.2 3B and Gemma 4 31B with five memory strategies and predictive baselines, comparing discrimination, alert consistency and computational efficiency.
+- Retrospective research, not a clinically validated surveillance tool. This independent portfolio copy suppresses small-group statistics in selected result tables and preserves the original collaborative paper and poster.
+
+[My MIMIC-IV contribution](https://github.com/jihongcha/hospital-onset-infection-surveillance/tree/main/MIMIC-IV) · [Paper](https://github.com/jihongcha/hospital-onset-infection-surveillance/blob/main/docs/paper.pdf) · [Poster](https://github.com/jihongcha/hospital-onset-infection-surveillance/blob/main/docs/poster.pdf) · [Original collaborative repository](https://github.com/sharduldhande/llm-sentinels-hoi)
+
 ### [Student Academic Performance Analysis](https://github.com/jihongcha/student-academic-performance-analysis)
 *Applied statistics · Observational research · Python · Group-aware validation*
 
